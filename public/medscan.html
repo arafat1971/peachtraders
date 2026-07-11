@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedScan AI | PeachTraders</title>
+    <meta name="description" content="The world's most premium medication tracker. Never forget a pill with AI-driven insights and frictionless logging.">
+    <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="g-nav">
+        <a href="index.html" style="display: flex; align-items: center; gap: 8px; font-weight: 600; text-decoration: none; color: inherit;">
+            <span style="font-size: 1.2rem;">&larr;</span> Back to Apps
+        </a>
+    </nav>
+
+    <div class="container medscan-page">
+        
+        <header class="medscan-hero">
+            <img src="assets/icons/med_ai_icon.png" alt="MedScan AI Logo" class="medscan-logo">
+            <h1 class="profile-title" style="margin-top: 16px;">MedScan AI</h1>
+            <p class="profile-bio" style="font-size: 1.25rem; max-width: 600px; margin: 0 auto;">The world's most premium medication tracker.<br>Frictionless logging, AI safety alerts, and beautiful insights.</p>
+            
+            <div class="waitlist-form">
+                <input type="email" placeholder="Enter your email" class="waitlist-input">
+                <button class="btn-get waitlist-btn">Join Waitlist</button>
+            </div>
+            <p class="waitlist-sub">Coming soon to the App Store and Google Play.</p>
+        </header>
+
+        <section class="medscan-showcase">
+            <div class="mockup-large">
+                <img src="assets/mockups/med_ai_mockup.png" alt="MedScan AI Dashboard" class="screenshot large-screenshot">
+            </div>
+            
+            <div class="feature-list">
+                <div class="feature-item">
+                    <div class="feature-icon">✨</div>
+                    <h3>Frictionless Onboarding</h3>
+                    <p>No passwords. No complicated setup. Just sign in and start tracking your health instantly.</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">📸</div>
+                    <h3>Smart AI Scanner</h3>
+                    <p>Point your camera at any medication bottle. We automatically extract the dosage and schedule.</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">⚠️</div>
+                    <h3>Safety Alerts</h3>
+                    <p>Our intelligent system warns you of potential interactions between medications and supplements.</p>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Insights & Gamification</h3>
+                    <p>Earn beautiful 3D badges and view your weekly health recap in stunning gradient charts.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="medscan-gallery">
+            <h2 class="gallery-title">A look inside</h2>
+            <div class="screenshots" style="justify-content: center;">
+                <img src="assets/mockups/med_ai_mockup_2.png" alt="MedScan AI Screen 2" class="screenshot">
+                <img src="assets/mockups/med_ai_mockup_3.png" alt="MedScan AI Screen 3" class="screenshot">
+            </div>
+        </section>
+
+        <section class="medscan-cta">
+            <h2 class="profile-title">Ready to transform your health?</h2>
+            <div class="waitlist-form" style="margin-top: 24px;">
+                <input type="email" placeholder="Enter your email" class="waitlist-input">
+                <button class="btn-get waitlist-btn">Join Waitlist</button>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Compliant Footer -->
+    <footer class="site-footer">
+        <div class="site-footer-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="support.html">Contact Support</a>
+        </div>
+        <p>&copy; 2026 PeachTraders Studio. All rights reserved.</p>
+    </footer>
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+        <div class="cookie-content">
+            <p>We use cookies, including third-party cookies from Google, to personalize content and ads, provide social media features, and analyze our traffic. By clicking "Accept", you consent to our use of cookies.</p>
+            <div class="cookie-actions">
+                <a href="privacy.html" class="cookie-link">Learn More</a>
+                <button id="accept-cookies" class="btn-get">Accept</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            if (!localStorage.getItem("cookieConsent")) {
+                document.getElementById("cookie-banner").style.display = "block";
+            }
+            document.getElementById("accept-cookies").addEventListener("click", function() {
+                localStorage.setItem("cookieConsent", "true");
+                document.getElementById("cookie-banner").style.display = "none";
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service | PeachTraders</title>
+    <meta name="description" content="Terms of Service for PeachTraders applications and website.">
+    <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="g-nav">
+        <a href="/" class="g-nav-brand">
+            <img src="assets/icons/favicon.png" alt="PeachTraders Icon">
+            peachtraders.web.app
+        </a>
+        <div class="g-nav-actions">
+            <a href="support.html">Support</a>
+        </div>
+    </nav>
+
+    <main class="content-page">
+        <h1>Terms of Service</h1>
+        <p><strong>Effective Date:</strong> July 12, 2026</p>
+
+        <h2>1. Acceptance of Terms</h2>
+        <p>By downloading or using apps published by PeachTraders (including MedScan AI, DocuScan Pro, etc.) and by visiting this website, you agree to be bound by these Terms of Service. If you disagree with any part of the terms, you may not access our services.</p>
+
+        <h2>2. Age Restrictions (Google Play Console Policy)</h2>
+        <p>Our applications are not intended for children under the age of 13. By using our services, you warrant that you are at least 13 years of age. If you are under 18, you must have your parent or guardian's permission to use the Service. We do not knowingly collect personal identifiable information from children under 13.</p>
+
+        <h2>3. Intellectual Property</h2>
+        <p>The Service and its original content (excluding content provided by you), features, and functionality are and will remain the exclusive property of PeachTraders and its licensors. Our trademarks and trade dress may not be used in connection with any product or service without our prior written consent.</p>
+
+        <h2>4. User Conduct</h2>
+        <p>You agree not to use the Service in any way that violates any applicable local, state, national, or international law or regulation. You may not attempt to reverse engineer, decompile, or otherwise extract the source code of our applications.</p>
+
+        <h2>5. Medical Disclaimer (Important for Health Apps)</h2>
+        <p><strong>Content provided through MedScan AI is for informational purposes only and is NOT a substitute for professional medical advice, diagnosis, or treatment.</strong> Always seek the advice of your physician or other qualified health provider with any questions you may have regarding a medical condition.</p>
+
+        <h2>6. Limitation of Liability</h2>
+        <p>In no event shall PeachTraders, nor its directors, employees, partners, agents, suppliers, or affiliates, be liable for any indirect, incidental, special, consequential or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from (i) your access to or use of or inability to access or use the Service; (ii) any conduct or content of any third party on the Service; (iii) any content obtained from the Service; and (iv) unauthorized access, use or alteration of your transmissions or content.</p>
+
+        <h2>7. Changes</h2>
+        <p>We reserve the right, at our sole discretion, to modify or replace these Terms at any time. What constitutes a material change will be determined at our sole discretion.</p>
+
+        <h2>8. Contact Us</h2>
+        <p>If you have any questions about these Terms, please contact us at <strong>support@peachtraders.xyz</strong>.</p>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="support.html">Contact Support</a>
+        </div>
+        <p>&copy; 2026 PeachTraders Studio. All rights reserved.</p>
+    </footer>
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+        <div class="cookie-content">
+            <p>We use cookies, including third-party cookies from Google, to personalize content and ads, provide social media features, and analyze our traffic. By clicking "Accept", you consent to our use of cookies.</p>
+            <div class="cookie-actions">
+                <a href="privacy.html" class="cookie-link">Learn More</a>
+                <button id="accept-cookies" class="btn-get">Accept</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            if (!localStorage.getItem("cookieConsent")) {
+                document.getElementById("cookie-banner").style.display = "block";
+            }
+            document.getElementById("accept-cookies").addEventListener("click", function() {
+                localStorage.setItem("cookieConsent", "true");
+                document.getElementById("cookie-banner").style.display = "none";
+            });
+        });
+    </script>
+</body>
+</html>

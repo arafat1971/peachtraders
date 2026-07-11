@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Support | PeachTraders</title>
+    <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="g-nav">
+        <a href="/" class="g-nav-brand">
+            <img src="assets/icons/favicon.png" alt="PeachTraders Icon">
+            peachtraders.web.app
+        </a>
+        <div class="g-nav-actions">
+            <a href="support.html">Support</a>
+        </div>
+    </nav>
+
+    <main class="content-page">
+        <h1>Contact Support</h1>
+        <p>Need help with one of our apps? We're here for you. Fill out the form below or email us directly at <strong>support@peachtraders.xyz</strong>.</p>
+
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent! Our support team will get back to you shortly.');">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" required placeholder="Your full name">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" required placeholder="Your email address">
+            </div>
+
+            <div class="form-group">
+                <label for="app">Which app do you need help with?</label>
+                <select id="app" required style="padding: 0.75rem 1rem; border-radius: 10px; border: 1px solid var(--border-color); background: var(--hover-bg); font-family: inherit; font-size: 1rem;">
+                    <option value="">Select an app...</option>
+                    <option value="medscan">MedScan AI</option>
+                    <option value="luna">Luna Manifestation</option>
+                    <option value="cashlens">CashLens Counter</option>
+                    <option value="docuscan">DocuScan Pro</option>
+                    <option value="zenith">Zenith Fitness</option>
+                    <option value="other">Other / General Inquiry</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" required placeholder="How can we help you today?"></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="support.html">Contact Support</a>
+        </div>
+        <p>&copy; 2026 PeachTraders Studio. All rights reserved.</p>
+    </footer>
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+        <div class="cookie-content">
+            <p>We use cookies, including third-party cookies from Google, to personalize content and ads, provide social media features, and analyze our traffic. By clicking "Accept", you consent to our use of cookies.</p>
+            <div class="cookie-actions">
+                <a href="privacy.html" class="cookie-link">Learn More</a>
+                <button id="accept-cookies" class="btn-get">Accept</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            if (!localStorage.getItem("cookieConsent")) {
+                document.getElementById("cookie-banner").style.display = "block";
+            }
+            document.getElementById("accept-cookies").addEventListener("click", function() {
+                localStorage.setItem("cookieConsent", "true");
+                document.getElementById("cookie-banner").style.display = "none";
+            });
+        });
+    </script>
+</body>
+</html>
